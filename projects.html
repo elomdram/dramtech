@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets - DramTech</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- favi -->
+    <link rel="icon" type="image/x-icon" href="assets/img/icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-text">Dram<span>Tech</span></div>
+                </a>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html" class="active">Projets</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Projects Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nos Réalisations</h1>
+                <p>Découvrez comment nous avons aidé nos clients à transformer leurs défis en succès grâce à des solutions technologiques innovantes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section class="section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <div class="project-tags" style="justify-content: center; gap: 1rem;">
+                    <button class="tag active" data-filter="all">Tous</button>
+                    <button class="tag" data-filter="web">Web</button>
+                    <button class="tag" data-filter="mobile">Mobile</button>
+                    <button class="tag" data-filter="ai">IA/Data</button>
+                    <button class="tag" data-filter="management">Gestion</button>
+                </div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Projet 1 -->
+                <div class="project-card" data-category="web management">
+                    <div class="project-image">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Ewopo Gestion RH</h3>
+                        <p>Plateforme complète de gestion des ressources humaines automatisant les processus de recrutement, évaluation et gestion des talents.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web App</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Automatisation</span>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #2563eb;">
+                            <i class="fas fa-check-circle"></i> Réduction de 40% du temps de recrutement
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Projet 2 -->
+                <div class="project-card" data-category="web management">
+                    <div class="project-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Système de Gestion Scolaire</h3>
+                        <p>Solution complète de gestion académique avec suivi des élèves, gestion des notes, emplois du temps et communication parents-école.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web App</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Mobile</span>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #2563eb;">
+                            <i class="fas fa-check-circle"></i> Déployé dans 5 établissements
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Projet 3 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Dram'Friend</h3>
+                        <p>Réseau social communautaire favorisant la collaboration et le partage de connaissances au sein des organisations.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Social</span>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #2563eb;">
+                            <i class="fas fa-check-circle"></i> +500 utilisateurs actifs
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Projet 4 -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Plateforme d'Analyse Prédictive</h3>
+                        <p>Système d'analyse de données avec modèles de machine learning pour prédire les tendances du marché et optimiser les décisions.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Data Science</span>
+                            <span class="tag">Dashboard</span>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #2563eb;">
+                            <i class="fas fa-check-circle"></i> Précision de prédiction: 92%
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Projet 5 -->
+                <div class="project-card" data-category="mobile management">
+                    <div class="project-image">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Application de Logistique</h3>
+                        <p>Application mobile pour la gestion de flotte et suivi en temps réel des livraisons avec géolocalisation et notifications.</p>
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Mobile</span>
+                            <span class="tag">API</span>
+                            <span class="tag">Géolocalisation</span>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #2563eb;">
+                            <i class="fas fa-check-circle"></i> Réduction de 25% des retards
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Projet 6 -->
+                <div class="project-card" data-category="web ai">
+                    <div class="project-image">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Chatbot Intelligent</h3>
+                        <p>Assistant virtuel utilisant le NLP pour le service client, capable de comprendre et répondre aux requêtes en temps réel.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">IA</span>
+                            <span class="tag">WebSocket</span>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #2563eb;">
+                            <i class="fas fa-check-circle"></i> Réponse à 80% des requêtes automatiquement
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" style="background: #f8fafc;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Témoignages Clients</h2>
+                <p>Ce que nos clients disent de notre collaboration</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; border-radius: 50%; background: #e0f2fe; display: flex; align-items: center; justify-content: center; margin-right: 1rem; color: #2563eb; font-size: 1.5rem;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin: 0;">Directeur RH</h4>
+                            <p style="color: #64748b; margin: 0;">Entreprise de services</p>
+                        </div>
+                    </div>
+                    <p style="font-style: italic; color: #475569;">"La plateforme Ewopo Gestion RH a transformé notre processus de recrutement. Ce qui prenait des semaines se fait maintenant en quelques jours. L'équipe DramTech a fait un travail exceptionnel."</p>
+                </div>
+                
+                <div class="service-card">
+                    <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; border-radius: 50%; background: #e0f2fe; display: flex; align-items: center; justify-content: center; margin-right: 1rem; color: #2563eb; font-size: 1.5rem;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin: 0;">Directeur d'École</h4>
+                            <p style="color: #64748b; margin: 0;">Institution éducative</p>
+                        </div>
+                    </div>
+                    <p style="font-style: italic; color: #475569;">"Le système de gestion scolaire a simplifié toutes nos opérations administratives. La communication avec les parents est bien meilleure et nous gagnons un temps précieux."</p>
+                </div>
+                
+                <div class="service-card">
+                    <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; border-radius: 50%; background: #e0f2fe; display: flex; align-items: center; justify-content: center; margin-right: 1rem; color: #2563eb; font-size: 1.5rem;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin: 0;">PDG</h4>
+                            <p style="color: #64748b; margin: 0;">Startup technologique</p>
+                        </div>
+                    </div>
+                    <p style="font-style: italic; color: #475569;">"DramFriend a créé une vraie communauté au sein de notre entreprise. L'équipe a su comprendre nos besoins spécifiques et livrer une solution parfaitement adaptée."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">DramTech</div>
+                    <p style="color: #cbd5e1; margin-bottom: 1.5rem;">Des solutions technologiques innovantes pour transformer votre entreprise.</p>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="#" style="color: white; font-size: 1.25rem;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="color: white; font-size: 1.25rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; font-size: 1.25rem;"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <div style="color: #cbd5e1;">
+                        <p><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Togo</p>
+                        <p><i class="fas fa-envelope" style="margin-right: 10px;"></i> contact@dram-tech.com</p>
+                        <p><i class="fas fa-phone" style="margin-right: 10px;"></i> +228 98 14 48 46</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2022 - 2026 DramTech. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Filtrage des projets
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('[data-filter]');
+            const projectCards = document.querySelectorAll('.project-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Mettre à jour le bouton actif
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    // Filtrer les projets
+                    projectCards.forEach(card => {
+                        if (filterValue === 'all') {
+                            card.style.display = 'block';
+                        } else {
+                            const categories = card.getAttribute('data-category').split(' ');
+                            if (categories.includes(filterValue)) {
+                                card.style.display = 'block';
+                            } else {
+                                card.style.display = 'none';
+                            }
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
